@@ -1,0 +1,27 @@
+{
+  "flow_has_accent_key": false,
+  "flow_stage_count": 13,
+  "flow_stage_titles": [
+    "Encode protein sequences",
+    "Estimate horizon support",
+    "Blend exponential support",
+    "Propagate initial support",
+    "Project residue profiles",
+    "Rescore selected pairs",
+    "Propagate support",
+    "Build a guide tree",
+    "Merge profiles along the tree",
+    "Reestimate the guide tree",
+    "Score cross-cut residue pairs",
+    "Realign sequence groups",
+    "Restore residues and emit rows"
+  ],
+  "tool": "ChorusMSA",
+  "category": "msa",
+  "ontology_task": "msa",
+  "feed_date": "2026-11-11",
+  "ontology_row_count": 31,
+  "tool_method_count": 10,
+  "ontology_outside_count": 0,
+  "ontology_alt": "ChorusMSA ranks 11 of 26 in msa (Combined 50.5, SOTA baseline 51.4). It uses 10 ontology methods; 0 are outside the reference library."
+}

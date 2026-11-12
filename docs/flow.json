@@ -1,0 +1,817 @@
+{
+  "schema_version": "toolrepo-flow/1",
+  "tool": "ChorusMSA",
+  "category": "msa",
+  "source": {
+    "files": [
+      "build.sh",
+      "run.sh",
+      "src/aligner.hpp",
+      "src/consistency.hpp",
+      "src/fasta.hpp",
+      "src/main.cpp",
+      "src/model.hpp",
+      "src/posterior.hpp"
+    ]
+  },
+  "author": {
+    "model": "gpt-6-astra",
+    "date": "2026-11-11"
+  },
+  "inputs": [
+    {
+      "id": "proteins",
+      "label": "Proteins",
+      "format": "FASTA",
+      "read": true
+    }
+  ],
+  "outputs": [
+    {
+      "id": "alignment",
+      "label": "Alignment",
+      "format": "aligned FASTA"
+    }
+  ],
+  "stages": [
+    {
+      "id": "encode",
+      "title": "Encode protein sequences",
+      "detail": "Read N sequences, remove gap symbols and uppercase residues; retain headers for output.",
+      "methods": [],
+      "condition": null,
+      "drops": "input gap symbols",
+      "reads": [
+        "proteins"
+      ],
+      "evidence": [
+        {
+          "file": "src/main.cpp",
+          "lines": [
+            19,
+            19
+          ],
+          "snippet": "auto seqs = chorus::read_fasta(in_path);"
+        },
+        {
+          "file": "src/fasta.hpp",
+          "lines": [
+            93,
+            96
+          ],
+          "snippet": "if (c == ' ' || c == '\\t' || is_gap_char(c)) continue;"
+        }
+      ]
+    },
+    {
+      "id": "posterior",
+      "title": "Estimate horizon support",
+      "detail": "Use five-state forward–backward marginals at three substitution horizons; prune horizons when N>50.",
+      "methods": [
+        "residue_scoring/probabilistic_scores/pairwise_posterior_probability"
+      ],
+      "condition": "If N>1",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            797,
+            797
+          ],
+          "snippet": "if (N == 1) return {seqs[0].raw};"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            802,
+            805
+          ],
+          "snippet": "EvolutionaryModel model;"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            537,
+            537
+          ],
+          "snippet": "log_Z_h[h] = forward_backward_5state_ws(Lx, Ly, hmm_tp, ws, ws.post_h[h].data());"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            541,
+            553
+          ],
+          "snippet": "if (s1 >= 0.24) run_h(0);"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            374,
+            374
+          ],
+          "snippet": "const bool adaptive_h = (N > 50);"
+        },
+        {
+          "file": "src/model.hpp",
+          "lines": [
+            174,
+            174
+          ],
+          "snippet": "const double taus[NH] = {0.55, 1.05, 1.75};"
+        }
+      ]
+    },
+    {
+      "id": "blend",
+      "title": "Blend exponential support",
+      "detail": "Blend exponential and horizon marginals by root mean square (40:60); retain support ≥0.005.",
+      "methods": [
+        "residue_scoring/probabilistic_scores/pairwise_posterior_probability"
+      ],
+      "condition": "If N>1",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            593,
+            593
+          ],
+          "snippet": "forward_backward_5state_ws(Lx, Ly, pf_tp, ws, ws.post_pf.data());"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            613,
+            613
+          ],
+          "snippet": "float p     = std::sqrt(0.60f * p_hmm * p_hmm + 0.40f * pf * pf);"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            614,
+            614
+          ],
+          "snippet": "if (p >= POST_CUTOFF) {"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            9,
+            9
+          ],
+          "snippet": "static constexpr float POST_CUTOFF = 0.005f;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            386,
+            386
+          ],
+          "snippet": "double s = std::min(1.0, pxy.expected_acc / static_cast<double>(minL));"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            395,
+            395
+          ],
+          "snippet": "update_seq_weights(lib);"
+        }
+      ]
+    },
+    {
+      "id": "precons",
+      "title": "Propagate initial support",
+      "detail": "Apply one sparse consistency round through up to 36 bridge sequences; use 24 when N>50.",
+      "methods": [
+        "residue_scoring/consistency_scores/consistency_transformation"
+      ],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            397,
+            397
+          ],
+          "snippet": "if (N == 2) return lib;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            400,
+            400
+          ],
+          "snippet": "run_consistency_rounds(lib, seqs, pairs, 1);"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            31,
+            31
+          ],
+          "snippet": "const int max_bridges = (N <= 50) ? 36 : 24;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            141,
+            141
+          ],
+          "snippet": "acc[j] += w_ik * pzy.val[k2];"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            155,
+            160
+          ],
+          "snippet": "float p = num / denom;"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "title": "Project residue profiles",
+      "detail": "Project matches with support ≥0.12 into residue frequencies; add pseudocounts with strength 2.5.",
+      "methods": [],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            403,
+            403
+          ],
+          "snippet": "std::vector<SeqProfile> sprof = build_seq_profiles(lib, seqs, model);"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            214,
+            214
+          ],
+          "snippet": "const double tau_pc = 2.5;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            249,
+            255
+          ],
+          "snippet": "counts[z_aa] += 1.5 * wz * p2;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            278,
+            286
+          ],
+          "snippet": "const double alpha = tau_pc / (eff_extra + tau_pc);"
+        }
+      ]
+    },
+    {
+      "id": "rescore",
+      "title": "Rescore selected pairs",
+      "detail": "Blend 35 % raw and 65 % profile support below similarity 0.62; use representative gates for N>42.",
+      "methods": [],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            409,
+            410
+          ],
+          "snippet": "is_rep.assign(N, 0);"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            428,
+            445
+          ],
+          "snippet": "const double rep_thresh = (N > 75) ? 0.56 : 0.65;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            462,
+            462
+          ],
+          "snippet": "(s_init < 0.62) && ((N <= 42) || ((N <= 75) ? (is_rep[x] || is_rep[y]) : (is_rep[x] && is_rep[y])))"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            464,
+            464
+          ],
+          "snippet": "compute_scp_pair_posterior_ws(sprof[x], sprof[y], model, ws, (N > 42 && s_init < 0.25))"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            465,
+            465
+          ],
+          "snippet": "merged = blend_sparse(raw_upper[idx], p_scp, 0.35f, 0.65f);"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            467,
+            467
+          ],
+          "snippet": "merged = std::move(raw_upper[idx]);"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            716,
+            716
+          ],
+          "snippet": "log_Z_h[h] = forward_backward_5state_ws(Lx, Ly, hmm_tp, ws, ws.post_h[h].data());"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            761,
+            761
+          ],
+          "snippet": "forward_backward_5state_ws(Lx, Ly, pf_tp, ws, ws.post_pf.data());"
+        },
+        {
+          "file": "src/posterior.hpp",
+          "lines": [
+            779,
+            779
+          ],
+          "snippet": "float p     = std::sqrt(0.60f * p_hmm * p_hmm + 0.40f * pf * pf);"
+        }
+      ]
+    },
+    {
+      "id": "finalcons",
+      "title": "Propagate support",
+      "detail": "Reweight sequences; propagate sparse support twice, or once if N>65.",
+      "methods": [],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            193,
+            201
+          ],
+          "snippet": "lib.seq_weight[x] = 1.0 / eff;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            483,
+            485
+          ],
+          "snippet": "const int final_cons_iters = (N > 65) ? 1 : consistency_iters;"
+        },
+        {
+          "file": "src/consistency.hpp",
+          "lines": [
+            485,
+            485
+          ],
+          "snippet": "run_consistency_rounds(lib, seqs, pairs, final_cons_iters);"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "title": "Build a guide tree",
+      "detail": "Cluster distances with 85 % weighted mean and 15 % minimum linkage.",
+      "methods": [
+        "guide_tree/agglomerative_clustering/upgma"
+      ],
+      "condition": "If N>1",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            809,
+            809
+          ],
+          "snippet": "std::vector<TreeNode> tree = build_guide_tree(lib, seqs, root, &s_arch);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            756,
+            762
+          ],
+          "snippet": "const double s_arch = 0.85 * s_min + 0.15 * s_dice;"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            701,
+            701
+          ],
+          "snippet": "double d = 0.85 * d_avg[u * cap + v] + 0.15 * d_min[u * cap + v];"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            725,
+            725
+          ],
+          "snippet": "double da = (wu * d_avg[u * cap + z] + wv * d_avg[v * cap + z]) / (wu + wv);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            726,
+            726
+          ],
+          "snippet": "double dm = std::min(d_min[u * cap + z], d_min[v * cap + z]);"
+        }
+      ]
+    },
+    {
+      "id": "progressive",
+      "title": "Merge profiles along the tree",
+      "detail": "Use full-grid, three-state DP with position-specific gap costs and free ends; merge from leaves to root.",
+      "methods": [
+        "gap_model/gap_costs/position_specific_gap_penalty",
+        "gap_model/gap_costs/terminal_gap_discount",
+        "alignment_algorithm/dynamic_programming/global_dp",
+        "assembly_strategy/guide_tree_guided/progressive_profile_merging"
+      ],
+      "condition": "If N>1",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            812,
+            812
+          ],
+          "snippet": "Profile msa = progressive_from_tree(tree, root, N, seqs, lib, model, params);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            781,
+            784
+          ],
+          "snippet": "node_prof[u] = align_profiles(node_prof[l], node_prof[r], seqs, lib, model, params);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            313,
+            313
+          ],
+          "snippet": "openA[i] = static_cast<float>(params.gap_open * cont * (0.4 + 0.6 * hom) * stiffA[i]);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            334,
+            334
+          ],
+          "snippet": "for (int j = 1; j <= LB; ++j) extB_arr[j] = static_cast<float>(params.gap_ext * occB[j - 1]);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            350,
+            350
+          ],
+          "snippet": "const float extA_i = (i < LA) ? static_cast<float>(params.gap_ext * occA[i - 1]) : 0.0f;"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            399,
+            409
+          ],
+          "snippet": "if (gb_prev > bestGB)    { bestGB = gb_prev;    srcGB = 2; }"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            433,
+            440
+          ],
+          "snippet": "while (ci > 0 || cj > 0) {"
+        }
+      ]
+    },
+    {
+      "id": "retree",
+      "title": "Reestimate the guide tree",
+      "detail": "Rebuild distances from aligned pairs; for N≤65, realign on the new tree and keep objective gains >1e-7.",
+      "methods": [
+        "iterative_refinement/model_reestimation/tree_reestimation"
+      ],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            814,
+            815
+          ],
+          "snippet": "std::vector<std::string> out(N);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            852,
+            852
+          ],
+          "snippet": "msa_sim_sum += 0.65 * pval + 0.35 * bl;"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            863,
+            863
+          ],
+          "snippet": "tree2 = build_guide_tree_from_dist(N, dist2, root2);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            864,
+            869
+          ],
+          "snippet": "if (obj2 > obj1 + 1e-7) {"
+        }
+      ]
+    },
+    {
+      "id": "scorecuts",
+      "title": "Score cross-cut residue pairs",
+      "detail": "Score pairs across each cut; internal gap runs cost 0.030 + 0.002 per residue, with free ends.",
+      "methods": [
+        "gap_model/gap_costs/affine_gap_penalty"
+      ],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            946,
+            946
+          ],
+          "snippet": "double cur_cross = evaluate_cross_objective(msa, mask, seqs, lib, model, params);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            530,
+            530
+          ],
+          "snippet": "const double wxy = lib.seq_weight[x] * lib.seq_weight[y];"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            548,
+            556
+          ],
+          "snippet": "pair_score += static_cast<double>(pxy.val[k]) * (2.0 + sub_tie);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            558,
+            562
+          ],
+          "snippet": "if (di > 1) pair_score -= params.gap_open * 0.5 + params.gap_ext * (di - 1);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            61,
+            62
+          ],
+          "snippet": "double gap_ext = 0.002;"
+        }
+      ]
+    },
+    {
+      "id": "refine",
+      "title": "Realign sequence groups",
+      "detail": "Test cuts from both trees, single sequences and nearest-neighbour groups; accept cross-cut gains >1e-7.",
+      "methods": [
+        "iterative_refinement/sequence_set_realignment/bipartition_realignment"
+      ],
+      "condition": "If N>2",
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            889,
+            897
+          ],
+          "snippet": "for (int leaf : tree2[u].leaves) m[leaf] = 1;"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            908,
+            908
+          ],
+          "snippet": "int max_leaves = (N <= 45) ? N : 24;"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            916,
+            929
+          ],
+          "snippet": "int max_knn = std::min(N / 2, 4);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            947,
+            951
+          ],
+          "snippet": "Profile cand = align_profiles(pA, pB, seqs, lib, model, params);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            951,
+            951
+          ],
+          "snippet": "if (new_cross > cur_cross + 1e-7) {"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            933,
+            933
+          ],
+          "snippet": "const int max_passes = (N <= 45) ? 4 : 2;"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            961,
+            961
+          ],
+          "snippet": "if (N <= 45 || nthreads <= 1) {"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            997,
+            1003
+          ],
+          "snippet": "msa = std::move(cands[best_b]);"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            1017,
+            1017
+          ],
+          "snippet": "if (!any_improved && pass >= 1) break;"
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "title": "Restore residues and emit rows",
+      "detail": "Restore input residues and headers; verify equal row lengths and unchanged ungapped sequences.",
+      "methods": [],
+      "condition": null,
+      "drops": null,
+      "reads": [],
+      "evidence": [
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            797,
+            797
+          ],
+          "snippet": "if (N == 1) return {seqs[0].raw};"
+        },
+        {
+          "file": "src/aligner.hpp",
+          "lines": [
+            1023,
+            1026
+          ],
+          "snippet": "if (r >= 0) out[x][c] = seqs[x].raw[r];"
+        },
+        {
+          "file": "src/main.cpp",
+          "lines": [
+            21,
+            21
+          ],
+          "snippet": "chorus::write_afa(out_path, seqs, aligned);"
+        },
+        {
+          "file": "src/fasta.hpp",
+          "lines": [
+            114,
+            114
+          ],
+          "snippet": "if (aligned[i].size() != width) {"
+        },
+        {
+          "file": "src/fasta.hpp",
+          "lines": [
+            122,
+            122
+          ],
+          "snippet": "if (ungap != seqs[i].raw) {"
+        },
+        {
+          "file": "src/fasta.hpp",
+          "lines": [
+            131,
+            131
+          ],
+          "snippet": "out << '>' << seqs[i].header << '\\n';"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    [
+      "encode"
+    ],
+    [
+      "posterior"
+    ],
+    [
+      "blend"
+    ],
+    [
+      "precons"
+    ],
+    [
+      "project"
+    ],
+    [
+      "rescore"
+    ],
+    [
+      "finalcons",
+      "tree"
+    ],
+    [
+      "progressive"
+    ],
+    [
+      "retree"
+    ],
+    [
+      "scorecuts"
+    ],
+    [
+      "refine"
+    ],
+    [
+      "output"
+    ]
+  ],
+  "loops": [
+    {
+      "first_row": 9,
+      "last_row": 10,
+      "label": "Up to 4 passes; 2 if N>45"
+    }
+  ],
+  "bypass": []
+}

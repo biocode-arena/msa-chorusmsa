@@ -1,0 +1,398 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1173.77" viewBox="0 0 600 1173.77" font-family="Inter, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, &#x27;Helvetica Neue&#x27;, Arial, &#x27;Liberation Sans&#x27;, sans-serif" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">ChorusMSA · msa</title>
+<desc id="figure-description">ChorusMSA · msa. Rank and scores over 0–100 above a matrix of 28 ontology methods, including 0 outside the reference library. Method similarity S is shown for every mapped established tool.</desc>
+<rect x="0.5" y="0.5" width="599" height="1172.77" fill="#ffffff" stroke="#d5dde1" rx="8"/>
+<text x="16" y="29.4" font-size="15" fill="#202c3a" font-weight="600">ChorusMSA · msa</text>
+<text x="16" y="53.68" font-size="13" fill="#202c3a">Rank 11 of 26 · Combined 50.5 (98 % of SOTA baseline) · Quality 60.3 · Speed 17.4</text>
+<text x="268" y="134.093" font-size="12" fill="#202c3a" font-weight="600" transform="rotate(-45 268 129.773)">ChorusMSA</text>
+<text x="316" y="134.093" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 316 129.773)">MAFFT</text>
+<text x="348" y="134.093" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 348 129.773)">MUSCLE</text>
+<text x="380" y="134.093" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 380 129.773)">Clustal Omega</text>
+<text x="412" y="134.093" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 412 129.773)">FAMSA</text>
+<text x="444" y="134.093" font-size="12" fill="#202c3a" font-weight="400" transform="rotate(-45 444 129.773)">Kalign</text>
+<text x="240" y="160.093" font-size="12" fill="#202c3a" text-anchor="end">Rank of 26</text>
+<text x="268" y="160.093" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">11</text>
+<text x="316" y="160.093" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">6</text>
+<text x="348" y="160.093" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">10</text>
+<text x="380" y="160.093" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">13</text>
+<text x="412" y="160.093" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">14</text>
+<text x="444" y="160.093" font-size="12" fill="#202c3a" font-weight="600" text-anchor="middle">18</text>
+<text x="240" y="200.093" font-size="12" fill="#202c3a" text-anchor="end">Combined · SOTA baseline 51.4</text>
+<text x="268" y="180.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">50</text>
+<rect x="255" y="188.773" width="13.13" height="14" fill="#202c3a" data-score-bar="combined"/>
+<path d="M268.364,184.773 L268.364,206.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M268.364,184.773 L268.364,206.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="184.7728484044568" data-height="22"/>
+<text x="316" y="180.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">52</text>
+<rect x="303" y="188.773" width="13.442" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M316.364,184.773 L316.364,206.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M316.364,184.773 L316.364,206.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="184.7728484044568" data-height="22"/>
+<text x="348" y="180.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">51</text>
+<rect x="335" y="188.773" width="13.286" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M348.364,184.773 L348.364,206.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M348.364,184.773 L348.364,206.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="184.7728484044568" data-height="22"/>
+<text x="380" y="180.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">48</text>
+<rect x="367" y="188.773" width="12.454" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M380.364,184.773 L380.364,206.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M380.364,184.773 L380.364,206.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="184.7728484044568" data-height="22"/>
+<text x="412" y="180.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">46</text>
+<rect x="399" y="188.773" width="11.83" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M412.364,184.773 L412.364,206.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M412.364,184.773 L412.364,206.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="184.7728484044568" data-height="22"/>
+<text x="444" y="180.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="combined">37</text>
+<rect x="431" y="188.773" width="9.568" height="14" fill="#7d8a97" data-score-bar="combined"/>
+<path d="M444.364,184.773 L444.364,206.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M444.364,184.773 L444.364,206.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="combined" data-top="184.7728484044568" data-height="22"/>
+<text x="240" y="244.093" font-size="12" fill="#202c3a" text-anchor="end">Quality · SOTA baseline 58.9</text>
+<text x="268" y="224.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">60</text>
+<rect x="255" y="232.773" width="15.678" height="14" fill="#202c3a" data-score-bar="quality"/>
+<path d="M270.314,228.773 L270.314,250.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M270.314,228.773 L270.314,250.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="228.7728484044568" data-height="22"/>
+<text x="316" y="224.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">60</text>
+<rect x="303" y="232.773" width="15.47" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M318.314,228.773 L318.314,250.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M318.314,228.773 L318.314,250.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="228.7728484044568" data-height="22"/>
+<text x="348" y="224.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">60</text>
+<rect x="335" y="232.773" width="15.47" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M350.314,228.773 L350.314,250.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M350.314,228.773 L350.314,250.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="228.7728484044568" data-height="22"/>
+<text x="380" y="224.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">57</text>
+<rect x="367" y="232.773" width="14.716" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M382.314,228.773 L382.314,250.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M382.314,228.773 L382.314,250.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="228.7728484044568" data-height="22"/>
+<text x="412" y="224.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">54</text>
+<rect x="399" y="232.773" width="13.936" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M414.314,228.773 L414.314,250.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M414.314,228.773 L414.314,250.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="228.7728484044568" data-height="22"/>
+<text x="444" y="224.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="quality">46</text>
+<rect x="431" y="232.773" width="11.96" height="14" fill="#7d8a97" data-score-bar="quality"/>
+<path d="M446.314,228.773 L446.314,250.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M446.314,228.773 L446.314,250.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="quality" data-top="228.7728484044568" data-height="22"/>
+<text x="240" y="288.093" font-size="12" fill="#202c3a" text-anchor="end">Speed · SOTA baseline 36.0</text>
+<text x="268" y="268.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">17</text>
+<rect x="255" y="276.773" width="4.524" height="14" fill="#202c3a" data-score-bar="speed"/>
+<path d="M264.36,272.773 L264.36,294.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M264.36,272.773 L264.36,294.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="272.7728484044568" data-height="22"/>
+<text x="316" y="268.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">35</text>
+<rect x="303" y="276.773" width="9.022" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M312.36,272.773 L312.36,294.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M312.36,272.773 L312.36,294.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="272.7728484044568" data-height="22"/>
+<text x="348" y="268.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">28</text>
+<rect x="335" y="276.773" width="7.202" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M344.36,272.773 L344.36,294.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M344.36,272.773 L344.36,294.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="272.7728484044568" data-height="22"/>
+<text x="380" y="268.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">45</text>
+<rect x="367" y="276.773" width="11.778" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M376.36,272.773 L376.36,294.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M376.36,272.773 L376.36,294.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="272.7728484044568" data-height="22"/>
+<text x="412" y="268.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">54</text>
+<rect x="399" y="276.773" width="14.144" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M408.36,272.773 L408.36,294.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M408.36,272.773 L408.36,294.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="272.7728484044568" data-height="22"/>
+<text x="444" y="268.773" font-size="11" fill="#56657a" text-anchor="middle" data-score-value="speed">85</text>
+<rect x="431" y="276.773" width="22.1" height="14" fill="#7d8a97" data-score-bar="speed"/>
+<path d="M440.36,272.773 L440.36,294.773" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M440.36,272.773 L440.36,294.773" fill="none" stroke="#202c3a" stroke-width="1.5" data-baseline-tick="speed" data-top="272.7728484044568" data-height="22"/>
+<text x="240" y="328.093" font-size="12" fill="#202c3a" text-anchor="end">Method similarity S to ChorusMSA</text>
+<text x="316" y="327.733" font-size="11" fill="#202c3a" text-anchor="middle">0.72</text>
+<text x="348" y="327.733" font-size="11" fill="#202c3a" text-anchor="middle">0.50</text>
+<text x="380" y="327.733" font-size="11" fill="#202c3a" text-anchor="middle">0.43</text>
+<text x="412" y="327.733" font-size="11" fill="#202c3a" text-anchor="middle">0.58</text>
+<text x="444" y="327.733" font-size="11" fill="#202c3a" text-anchor="middle">0.50</text>
+<path d="M16,341.773 L584,341.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="358.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Pairwise distance</text>
+<text x="268" y="357.733" font-size="11" fill="#56657a" text-anchor="middle">none</text>
+<g data-method="unmapped:pairwise_distance">
+<text x="240" y="378.093" font-size="12" fill="#56657a" text-anchor="end" font-weight="400">no ontology term (2)</text>
+<rect x="262.5" y="368.273" width="11" height="11" fill="none" stroke="#56657a" stroke-dasharray="2 2"/>
+</g>
+<g data-method="pairwise_distance/alignment_based/pairwise_alignment_score">
+<text x="240" y="400.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Pairwise alignment score</text>
+<circle cx="268" cy="395.773" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="390.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="390.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="395.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="395.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="395.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="pairwise_distance/embedding/seed_distance_embedding">
+<text x="240" y="416.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Seed distance embedding</text>
+<circle cx="268" cy="411.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="411.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="411.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="406.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="411.773" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="406.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="pairwise_distance/word_matching/kmer_fraction">
+<text x="240" y="432.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">k-mer fraction</text>
+<circle cx="268" cy="427.773" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="422.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="427.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="427.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="427.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="427.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="pairwise_distance/approximate_matching/edit_distance_scan">
+<text x="240" y="448.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Edit distance scan</text>
+<circle cx="268" cy="443.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="443.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="443.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="443.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="443.773" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="438.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="pairwise_distance/approximate_matching/longest_common_subsequence">
+<text x="240" y="464.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Longest common subsequence</text>
+<circle cx="268" cy="459.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="459.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="459.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="459.773" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="454.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="459.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="pairwise_distance/alignment_based/alignment_derived_distance">
+<text x="240" y="480.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Alignment derived distance</text>
+<circle cx="268" cy="475.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="475.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="475.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="470.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="475.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="475.773" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,483.773 L584,483.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="500.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Guide tree</text>
+<g data-method="guide_tree/agglomerative_clustering/upgma">
+<text x="240" y="520.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">UPGMA</text>
+<rect x="262.5" y="510.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="510.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="510.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="510.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="515.773" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="510.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="guide_tree/vector_clustering/embedded_vector_clustering">
+<text x="240" y="542.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Embedded vector clustering</text>
+<circle cx="268" cy="537.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="537.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="537.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="532.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="537.773" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="532.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="guide_tree/agglomerative_clustering/single_linkage">
+<text x="240" y="558.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Single linkage</text>
+<circle cx="268" cy="553.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="553.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="553.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="553.773" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="548.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="553.773" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,561.773 L584,561.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="578.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Sequence weighting</text>
+<text x="268" y="577.733" font-size="11" fill="#56657a" text-anchor="middle">none</text>
+<g data-method="unmapped:sequence_weighting">
+<text x="240" y="598.093" font-size="12" fill="#56657a" text-anchor="end" font-weight="400">no ontology term (1)</text>
+<rect x="262.5" y="588.273" width="11" height="11" fill="none" stroke="#56657a" stroke-dasharray="2 2"/>
+</g>
+<g data-method="sequence_weighting/tree_derived_weights/tree_branch_weights">
+<text x="240" y="620.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Tree branch weights</text>
+<circle cx="268" cy="615.773" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="610.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="615.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="615.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="615.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="615.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="sequence_weighting/alignment_derived_weights/position_based_weights">
+<text x="240" y="636.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Position based weights</text>
+<circle cx="268" cy="631.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="631.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="631.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="626.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="631.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="631.773" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,639.773 L584,639.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="656.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Residue scoring</text>
+<g data-method="residue_scoring/consistency_scores/consistency_transformation">
+<text x="240" y="676.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Consistency transformation</text>
+<rect x="262.5" y="666.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="666.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="666.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="671.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="671.773" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="666.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="residue_scoring/probabilistic_scores/pairwise_posterior_probability">
+<text x="240" y="692.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Pairwise posterior probability</text>
+<rect x="262.5" y="682.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<circle cx="316" cy="687.773" r="1.5" fill="#d5dde1"/>
+<rect x="342.5" y="682.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="380" cy="687.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="687.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="687.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="residue_scoring/profile_scores/sum_of_pairs_profile">
+<text x="240" y="714.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Sum of pairs profile</text>
+<circle cx="268" cy="709.773" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="704.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="709.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="709.773" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="704.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="704.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="residue_scoring/probabilistic_scores/profile_hmm_comparison">
+<text x="240" y="730.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Profile HMM comparison</text>
+<circle cx="268" cy="725.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="725.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="725.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="720.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="725.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="725.773" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,733.773 L584,733.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="750.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Gap model</text>
+<g data-method="gap_model/gap_costs/terminal_gap_discount">
+<text x="240" y="770.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Terminal gap discount</text>
+<rect x="262.5" y="760.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="760.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="765.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="760.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="760.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="760.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="gap_model/gap_costs/affine_gap_penalty">
+<text x="240" y="786.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Affine gap penalty</text>
+<rect x="262.5" y="776.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="776.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="781.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="781.773" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="776.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="776.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="gap_model/gap_costs/position_specific_gap_penalty">
+<text x="240" y="802.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Position specific gap penalty</text>
+<rect x="262.5" y="792.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="792.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="797.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="797.773" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="792.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="797.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="unmapped:gap_model">
+<text x="240" y="818.093" font-size="12" fill="#56657a" text-anchor="end" font-weight="400">no ontology term (1)</text>
+<rect x="262.5" y="808.273" width="11" height="11" fill="none" stroke="#56657a" stroke-dasharray="2 2"/>
+</g>
+<g data-method="gap_model/probabilistic_gaps/hmm_transition_gap_model">
+<text x="240" y="840.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">HMM transition gap model</text>
+<circle cx="268" cy="835.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="835.773" r="1.5" fill="#d5dde1"/>
+<rect x="342.5" y="830.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="830.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="835.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="835.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="gap_model/gap_costs/family_size_gap_scaling">
+<text x="240" y="856.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Family size gap scaling</text>
+<circle cx="268" cy="851.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="851.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="851.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="851.773" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="846.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="851.773" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,859.773 L584,859.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="876.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Alignment algorithm</text>
+<g data-method="alignment_algorithm/dynamic_programming/global_dp">
+<text x="240" y="896.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Global DP</text>
+<rect x="262.5" y="886.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="886.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="891.773" r="1.5" fill="#d5dde1"/>
+<rect x="374.5" y="886.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="886.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="891.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="alignment_algorithm/probabilistic_decoding/maximum_expected_accuracy">
+<text x="240" y="918.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Maximum expected accuracy</text>
+<circle cx="268" cy="913.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="913.773" r="1.5" fill="#d5dde1"/>
+<rect x="342.5" y="908.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="908.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="412" cy="913.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="913.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="alignment_algorithm/dynamic_programming/local_dp">
+<text x="240" y="934.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Local DP</text>
+<circle cx="268" cy="929.773" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="924.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="929.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="929.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="929.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="929.773" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="alignment_algorithm/dynamic_programming/linear_space_dp">
+<text x="240" y="950.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Linear space DP</text>
+<circle cx="268" cy="945.773" r="1.5" fill="#d5dde1"/>
+<circle cx="316" cy="945.773" r="1.5" fill="#d5dde1"/>
+<circle cx="348" cy="945.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="945.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="945.773" r="1.5" fill="#d5dde1"/>
+<rect x="438.5" y="940.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<g data-method="alignment_algorithm/restricted_dynamic_programming/segment_anchored_dp">
+<text x="240" y="966.093" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Segment anchored DP</text>
+<circle cx="268" cy="961.773" r="1.5" fill="#d5dde1"/>
+<rect x="310.5" y="956.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="961.773" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="961.773" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="961.773" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="961.773" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,969.773 L584,969.773" fill="none" stroke="#d5dde1"/>
+<text x="16" y="986.093" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Assembly strategy</text>
+<g data-method="assembly_strategy/guide_tree_guided/progressive_profile_merging">
+<text x="240" y="1006.09" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Progressive profile merging</text>
+<rect x="262.5" y="996.273" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="996.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="342.5" y="996.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="374.5" y="996.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="406.5" y="996.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+<rect x="438.5" y="996.273" width="11" height="11" fill="#7d8a97" rx="2"/>
+</g>
+<path d="M16,1009.77 L584,1009.77" fill="none" stroke="#d5dde1"/>
+<text x="16" y="1026.09" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Iterative refinement</text>
+<g data-method="iterative_refinement/sequence_set_realignment/bipartition_realignment">
+<text x="240" y="1046.09" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Bipartition realignment</text>
+<rect x="262.5" y="1036.27" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="1036.27" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="1041.77" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="1041.77" r="1.5" fill="#d5dde1"/>
+<rect x="406.5" y="1036.27" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="444" cy="1041.77" r="1.5" fill="#d5dde1"/>
+</g>
+<g data-method="iterative_refinement/model_reestimation/tree_reestimation">
+<text x="240" y="1062.09" font-size="12" fill="#202c3a" text-anchor="end" font-weight="400">Tree reestimation</text>
+<rect x="262.5" y="1052.27" width="11" height="11" fill="#202c3a" rx="2"/>
+<rect x="310.5" y="1052.27" width="11" height="11" fill="#7d8a97" rx="2"/>
+<circle cx="348" cy="1057.77" r="1.5" fill="#d5dde1"/>
+<circle cx="380" cy="1057.77" r="1.5" fill="#d5dde1"/>
+<circle cx="412" cy="1057.77" r="1.5" fill="#d5dde1"/>
+<circle cx="444" cy="1057.77" r="1.5" fill="#d5dde1"/>
+</g>
+<path d="M16,1065.77 L584,1065.77" fill="none" stroke="#d5dde1"/>
+<text x="16" y="1082.09" font-size="12" fill="#202c3a" text-anchor="start" font-weight="600">Auxiliary evidence</text>
+<text x="268" y="1081.73" font-size="11" fill="#56657a" text-anchor="middle">none</text>
+<path d="M294,137.773 L294,1089.77" fill="none" stroke="#d5dde1"/>
+<rect x="16" y="1102.27" width="11" height="11" fill="#202c3a" rx="2"/>
+<text x="34" y="1111.73" font-size="11" fill="#56657a" data-key="square">this tool&#x27;s shared method</text>
+<rect x="193.339" y="1102.27" width="11" height="11" fill="#7d8a97" rx="2"/>
+<text x="211.339" y="1111.73" font-size="11" fill="#56657a" data-key="square">established tool</text>
+<rect x="319.198" y="1102.27" width="11" height="11" fill="none" stroke="#56657a" stroke-dasharray="2 2"/>
+<text x="337.198" y="1111.73" font-size="11" fill="#56657a" data-key="outline">no ontology term</text>
+<circle cx="454.905" cy="1107.77" r="1.5" fill="#d5dde1"/>
+<text x="467.405" y="1111.73" font-size="11" fill="#56657a" data-key="dot">not used</text>
+<path d="M21.5,1120.77 L21.5,1134.77" fill="none" stroke="#202c3a" stroke-width="1.5"/>
+<text x="34" y="1131.73" font-size="11" fill="#56657a" data-key="baseline">SOTA baseline (Leading SOTA tools)</text>
+<text x="16" y="1157.73" font-size="11" fill="#56657a">LLM-mapped on a draft ontology; not a novelty or quality score. Scores of 2026-11-11.</text>
+</svg>
