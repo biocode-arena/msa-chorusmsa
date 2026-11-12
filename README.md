@@ -22,11 +22,12 @@ Rank 11 of 26 in the msa Software Ranking, feed of 2026-11-11.
 
 *Figure 1. How ChorusMSA works. Steps of the default run in the benchmark, summarised by an LLM from the benchmarked source, each anchored to code lines. Tags name the ontology slot.*
 
-ChorusMSA aligns protein sequences with sparse pairwise posterior probabilities, probabilistic consistency and progressive profile alignment.
-It derives scoring matrices from BLOSUM62 at three spectral horizons, combines five-state pair-HMM and partition-function posteriors, and refines divergent pairs using sequence-centric profiles.
-Its guide tree blends average and single linkage.
-It re-estimates the tree from an initial alignment and accepts improving profile splits during iterative refinement.
-The implementation uses C++17 and OpenMP on CPUs.
+- Derive scoring matrices from BLOSUM62 at three spectral horizons
+- Combine five-state pair-HMM and partition-function posteriors
+- Refine divergent pairs using sequence-centric profiles
+- Re-estimate the guide tree from an initial alignment, blending average and single linkage
+- Accept improving profile splits during iterative refinement
+- Use C++17 and OpenMP on CPUs
 
 ## Design compared with established tools
 

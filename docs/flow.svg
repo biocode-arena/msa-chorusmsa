@@ -35,15 +35,15 @@
 <rect x="16" y="246" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <text x="28" y="265.96" font-size="11" fill="#56657a" font-weight="600">Residue scoring · If N&gt;1</text>
 <text x="28" y="288.04" font-size="14" fill="#202c3a" font-weight="600">Estimate horizon support</text>
-<text x="28" y="308.32" font-size="12" fill="#56657a">Use five-state forward–backward marginals at three substitution</text>
-<text x="28" y="323.32" font-size="12" fill="#56657a">horizons; prune horizons when N&gt;50.</text>
+<text x="28" y="308.32" font-size="12" fill="#56657a">Five-state forward–backward marginals at three substitution times</text>
+<text x="28" y="323.32" font-size="12" fill="#56657a">(horizons); prune horizons when N&gt;50.</text>
 </g>
 <g data-stage="blend">
 <rect x="16" y="359" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <text x="28" y="378.96" font-size="11" fill="#56657a" font-weight="600">Residue scoring · If N&gt;1</text>
 <text x="28" y="401.04" font-size="14" fill="#202c3a" font-weight="600">Blend exponential support</text>
-<text x="28" y="421.32" font-size="12" fill="#56657a">Blend exponential and horizon marginals by root mean square (40:60);</text>
-<text x="28" y="436.32" font-size="12" fill="#56657a">retain support ≥0.005.</text>
+<text x="28" y="421.32" font-size="12" fill="#56657a">Blend marginals from exponentiated scores and horizons by root mean</text>
+<text x="28" y="436.32" font-size="12" fill="#56657a">square (40:60); retain support ≥0.005.</text>
 </g>
 <g data-stage="precons">
 <rect x="16" y="472" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
@@ -63,8 +63,8 @@
 <rect x="16" y="698" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <text x="28" y="717.96" font-size="11" fill="#56657a" font-weight="600">If N&gt;2</text>
 <text x="28" y="740.04" font-size="14" fill="#202c3a" font-weight="600">Rescore selected pairs</text>
-<text x="28" y="760.32" font-size="12" fill="#56657a">Blend 35 % raw and 65 % profile support below similarity 0.62; use</text>
-<text x="28" y="775.32" font-size="12" fill="#56657a">representative gates for N&gt;42.</text>
+<text x="28" y="760.32" font-size="12" fill="#56657a">Blend 35 % raw and 65 % profile support below similarity 0.62; select</text>
+<text x="28" y="775.32" font-size="12" fill="#56657a">pairs via representatives for N&gt;42.</text>
 </g>
 <g data-stage="finalcons">
 <rect x="16" y="811" width="216" height="104" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
